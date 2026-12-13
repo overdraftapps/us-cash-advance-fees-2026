@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: US Cash Advance Apps Fee Directory (2026)
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+authors:
+  - family-names: Harad
+    given-names: Mitchel
+    orcid: ""
+repository-code: https://github.com/overdraftapps/cash-advance-apps
+url: https://overdraftapps.com/data/cash-advance-apps.json
+license: CC-BY-4.0
+version: 2026-12-06
+date-released: 2026-12-11
+keywords:
+  - cash advance
+  - earned wage access
+  - overdraft
+  - fintech fees
+  - United States

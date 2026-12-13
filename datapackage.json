@@ -1,0 +1,33 @@
+{
+  "name": "overdraftapps-us-cash-advance-fees-2026",
+  "title": "US Cash Advance Apps Fee Directory (2026)",
+  "description": "Structured comparison of US cash advance / earned-wage access apps: limits, subscription fees, express fees for a $100 advance, editorial ODA scores, and state coverage.",
+  "homepage": "https://overdraftapps.com/data/cash-advance-apps.json",
+  "version": "2026-12-06",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dataset",
+      "path": "dataset.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "dataset-json",
+      "path": "dataset.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Overdraft Apps live export",
+      "path": "https://overdraftapps.com/data/cash-advance-apps.json"
+    }
+  ]
+}

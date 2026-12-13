@@ -1,0 +1,16 @@
+{
+  "title": "US Cash Advance Apps Fee Directory (2026)",
+  "id": "KAGGLE_USERNAME_PLACEHOLDER/overdraftapps-us-cash-advance-fees-2026",
+  "subtitle": "Verified fees and limits from Overdraft Apps open directory export",
+  "description": "Structured comparison of US cash advance and earned-wage access apps from overdraftapps.com. Canonical live JSON: https://overdraftapps.com/data/cash-advance-apps.json",
+  "isPrivate": false,
+  "licenses": [{ "name": "copyright-authors" }],
+  "keywords": [
+    "finance",
+    "fintech",
+    "cash advance",
+    "overdraft",
+    "united states",
+    "overdraftapps"
+  ]
+}
