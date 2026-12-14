@@ -5,8 +5,7 @@ type: dataset
 authors:
   - family-names: Harad
     given-names: Mitchel
-    orcid: ""
-repository-code: https://github.com/overdraftapps/cash-advance-apps
+repository-code: https://github.com/overdraftapps/us-cash-advance-fees-2026
 url: https://overdraftapps.com/data/cash-advance-apps.json
 license: CC-BY-4.0
 version: 2026-12-06

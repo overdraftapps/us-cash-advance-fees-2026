@@ -1,6 +1,6 @@
 {
   "title": "US Cash Advance Apps Fee Directory (2026)",
-  "description": "Comprehensive directory of cash advance app fees, terms, and features in the United States. Data published at https://overdraftapps.com/data/cash-advance-apps.json with methodology available at https://overdraftapps.com/methodology/",
+  "description": "Structured US cash advance and earned-wage app fee directory from Overdraft Apps. Canonical live JSON: https://overdraftapps.com/data/cash-advance-apps.json Methodology: https://overdraftapps.com/methodology/",
   "creators": [
     {
       "name": "Harad, Mitchel",
@@ -13,24 +13,25 @@
     "united states",
     "overdraft apps"
   ],
-  "license": "cc-zero",
+  "license": "cc0-1.0",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-14",
   "related_identifiers": [
     {
       "identifier": "https://overdraftapps.com/data/cash-advance-apps.json",
-      "relation": "isDocumentedBy",
-      "resource_type": "dataset"
+      "relation": "references",
+      "scheme": "url"
     },
     {
       "identifier": "https://overdraftapps.com/methodology/",
-      "relation": "isDocumentedBy",
-      "resource_type": "text"
+      "relation": "references",
+      "scheme": "url"
     },
     {
       "identifier": "https://github.com/overdraftapps/us-cash-advance-fees-2026",
-      "relation": "isVersionOf",
+      "relation": "isversionof",
+      "scheme": "url",
       "resource_type": "software"
     }
-  ],
-  "upload_type": "dataset",
-  "publication_date": "2026-12-13"
+  ]
 }
